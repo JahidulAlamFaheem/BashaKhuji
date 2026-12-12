@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Private planning files (not published)
+/PROJECT_SPEC.md
+/AGENTS.md
+/docs/BUILD_PLAN.md
